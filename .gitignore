@@ -1,1 +1,4 @@
-.DS_Store
+.venv/
+.deps/
+__pycache__/
+runs/
